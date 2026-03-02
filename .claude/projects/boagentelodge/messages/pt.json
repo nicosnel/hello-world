@@ -1,0 +1,123 @@
+{
+  "nav": {
+    "home": "Início",
+    "rooms": "Quartos",
+    "restaurant": "Restaurante",
+    "gallery": "Galeria",
+    "contact": "Contacto",
+    "bookNow": "Reservar"
+  },
+  "home": {
+    "hero": {
+      "tagline": "Um cantinho tranquilo de Moçambique",
+      "description": "Uma pousada boutique acolhedora e despretenciosa, com jardins exuberantes, quartos confortáveis e o restaurante Zombie Cucumber mesmo à sua porta.",
+      "cta": "Ver Quartos",
+      "ctaSecondary": "Ver Restaurante"
+    },
+    "about": {
+      "title": "Bem-vindo à Boa Gente Lodge",
+      "body": "No coração de Moçambique, a Boa Gente Lodge é um lugar para desacelerar, respirar e sentir-se em casa. Somos uma pequena propriedade familiar com genuína paixão pela hospitalidade. Os nossos quartos no jardim são sossegados e confortáveis, a comida é fresca e honesta, e a recepção é sempre calorosa."
+    },
+    "features": {
+      "garden": {
+        "title": "Jardim Exuberante",
+        "description": "Acorde rodeado de vegetação tropical no nosso sossegado jardim."
+      },
+      "rooms": {
+        "title": "Quartos Confortáveis",
+        "description": "Quartos simplesmente decorados, pensados para descanso, com tudo o que precisa."
+      },
+      "restaurant": {
+        "title": "Zombie Cucumber",
+        "description": "Comida fresca e honesta com ingredientes locais — pequeno-almoço, almoço e jantar."
+      },
+      "location": {
+        "title": "Boa Localização",
+        "description": "Bem situado para explorar o melhor que Moçambique tem para oferecer."
+      }
+    },
+    "cta": {
+      "title": "Pronto para visitar?",
+      "description": "Reserve directamente connosco para obter as melhores tarifas e um toque pessoal.",
+      "button": "Verificar Disponibilidade"
+    }
+  },
+  "rooms": {
+    "title": "Os Nossos Quartos",
+    "subtitle": "Espaços simples e confortáveis para descanso",
+    "perNight": "por noite",
+    "guests": "hóspedes",
+    "bookRoom": "Reservar Este Quarto",
+    "checkAvailability": "Verificar Disponibilidade"
+  },
+  "restaurant": {
+    "title": "Zombie Cucumber",
+    "subtitle": "Comida fresca, sabores honestos",
+    "description": "O nosso restaurante serve pequeno-almoço, almoço e jantar com ingredientes frescos e locais. A ementa muda com as estações e o mercado — espere pratos simples e nutritivos com alma moçambicana.",
+    "hours": {
+      "title": "Horário de Funcionamento",
+      "breakfast": "Pequeno-almoço: 7:00 – 10:00",
+      "lunch": "Almoço: 12:00 – 15:00",
+      "dinner": "Jantar: 18:30 – 22:00"
+    },
+    "menu": {
+      "title": "Menu de Exemplo"
+    }
+  },
+  "gallery": {
+    "title": "Galeria",
+    "subtitle": "Um vislumbre da Boa Gente"
+  },
+  "contact": {
+    "title": "Entre em Contacto",
+    "subtitle": "Teremos muito prazer em responder",
+    "form": {
+      "name": "O Seu Nome",
+      "email": "Endereço de Email",
+      "message": "Mensagem",
+      "send": "Enviar Mensagem",
+      "success": "Obrigado! Entraremos em contacto em breve.",
+      "error": "Algo correu mal. Por favor tente novamente."
+    },
+    "info": {
+      "address": "Endereço",
+      "phone": "Telefone",
+      "email": "Email"
+    }
+  },
+  "booking": {
+    "title": "Reserve a Sua Estadia",
+    "checkIn": "Entrada",
+    "checkOut": "Saída",
+    "guests": "Hóspedes",
+    "room": "Quarto",
+    "summary": "Resumo da Reserva",
+    "nights": "noites",
+    "totalPrice": "Total",
+    "proceedToPayment": "Prosseguir para Pagamento",
+    "guestDetails": "Os Seus Dados",
+    "firstName": "Primeiro Nome",
+    "lastName": "Apelido",
+    "email": "Email",
+    "phone": "Telefone (opcional)",
+    "specialRequests": "Pedidos Especiais (opcional)",
+    "confirmBooking": "Confirmar e Pagar",
+    "success": {
+      "title": "Reserva Confirmada!",
+      "message": "Obrigado por reservar na Boa Gente Lodge. Foi enviado um email de confirmação."
+    }
+  },
+  "footer": {
+    "tagline": "Um cantinho tranquilo de Moçambique",
+    "quickLinks": "Links Rápidos",
+    "contact": "Contacto",
+    "followUs": "Siga-nos",
+    "rights": "Todos os direitos reservados."
+  },
+  "common": {
+    "loading": "A carregar...",
+    "error": "Algo correu mal",
+    "notFound": "Página não encontrada",
+    "backHome": "Voltar ao Início"
+  }
+}

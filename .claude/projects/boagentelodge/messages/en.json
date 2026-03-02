@@ -1,0 +1,123 @@
+{
+  "nav": {
+    "home": "Home",
+    "rooms": "Rooms",
+    "restaurant": "Restaurant",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "bookNow": "Book Now"
+  },
+  "home": {
+    "hero": {
+      "tagline": "Welcome to the land of Good People",
+      "description": "A warm, unpretentious boutique lodge with lush gardens, comfortable rooms, and the Zombie Cucumber restaurant right on your doorstep.",
+      "cta": "Explore Rooms",
+      "ctaSecondary": "View Restaurant"
+    },
+    "about": {
+      "title": "Terra da Boa Gente, Land of Good People",
+      "body": "These are the words the explorer Vasco da Gama used to describe the people living on the magnificent coast of today's province of Inhambane, where he chose to stop his sailing ships in 1498 on his way to his first exploratory voyage to India. At Boa Gente Lodge, we want to ensure our guests leave Mozambique with the same feeling as Vasco da Gama once did — a land of good people."
+    },
+    "features": {
+      "garden": {
+        "title": "Lush Garden",
+        "description": "Wake up surrounded by tropical greenery in our peaceful garden setting."
+      },
+      "rooms": {
+        "title": "Comfortable Rooms",
+        "description": "Simply furnished rooms designed for rest, with everything you need and nothing you don't."
+      },
+      "restaurant": {
+        "title": "Zombie Cucumber",
+        "description": "Fresh, honest food made with local ingredients — breakfast, lunch and dinner on site."
+      },
+      "location": {
+        "title": "Great Location",
+        "description": "Well-placed for exploring the best Mozambique has to offer."
+      }
+    },
+    "cta": {
+      "title": "Ready to visit?",
+      "description": "Book your stay directly with us for the best rates and a personal touch.",
+      "button": "Check Availability"
+    }
+  },
+  "rooms": {
+    "title": "Our Rooms",
+    "subtitle": "Simple, comfortable spaces designed for rest",
+    "perNight": "per night",
+    "guests": "guests",
+    "bookRoom": "Book This Room",
+    "checkAvailability": "Check Availability"
+  },
+  "restaurant": {
+    "title": "Zombie Cucumber",
+    "subtitle": "Fresh food, honest flavours",
+    "description": "Our on-site restaurant serves breakfast, lunch, and dinner using fresh, locally sourced ingredients. The menu changes with the seasons and the market — expect simple, nourishing dishes with a Mozambican soul.",
+    "hours": {
+      "title": "Opening Hours",
+      "breakfast": "Breakfast: 7:00 – 10:00",
+      "lunch": "Lunch: 12:00 – 15:00",
+      "dinner": "Dinner: 18:30 – 22:00"
+    },
+    "menu": {
+      "title": "Sample Menu"
+    }
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "A glimpse of Boa Gente"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "We'd love to hear from you",
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "message": "Message",
+      "send": "Send Message",
+      "success": "Thank you! We'll be in touch shortly.",
+      "error": "Something went wrong. Please try again."
+    },
+    "info": {
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email"
+    }
+  },
+  "booking": {
+    "title": "Book Your Stay",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "guests": "Guests",
+    "room": "Room",
+    "summary": "Booking Summary",
+    "nights": "nights",
+    "totalPrice": "Total",
+    "proceedToPayment": "Proceed to Payment",
+    "guestDetails": "Your Details",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "specialRequests": "Special Requests (optional)",
+    "confirmBooking": "Confirm & Pay",
+    "success": {
+      "title": "Booking Confirmed!",
+      "message": "Thank you for booking with Boa Gente Lodge. A confirmation email has been sent to you."
+    }
+  },
+  "footer": {
+    "tagline": "A quiet corner of Mozambique",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "notFound": "Page not found",
+    "backHome": "Back to Home"
+  }
+}
